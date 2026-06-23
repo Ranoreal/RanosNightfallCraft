@@ -15,7 +15,7 @@ Download [Prism Launcher](https://prismlauncher.org/download/windows/) (Alternat
 
 Download [Java 21](https://www.oracle.com/java/technologies/javase/jdk21-archive-downloads.html) (This specific version and up Required!!)
 
-Download the [Modpack Here](https://www.curseforge.com/minecraft/modpacks/nightfallcraft-the-casket-of-reveries/files/8220877)
+Download the [Modified Modpack Here](https://github.com/Ranoreal/RanosNightfallCraft/releases/tag/1) or [Vanilla Modpack Here](https://www.curseforge.com/minecraft/modpacks/nightfallcraft-the-casket-of-reveries/files/8220877)
 
 Credits to the original modpack: [NightfallCraft - The Casket of Reveries](https://www.curseforge.com/minecraft/modpacks/nightfallcraft-the-casket-of-reveries) [[ P1nero ]](https://www.curseforge.com/members/p1nero/projects)
 
